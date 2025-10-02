@@ -1,0 +1,47 @@
+*{
+	all: unset;
+  font-family: "JetBrainsMono Nerd Font Propo";
+}
+
+tooltip {
+    background-color: #0e0e0e;
+    opacity: 0.8;
+  }
+
+window>box{
+	font-family: Courier, monospace;
+	margin: 12px 0px 12px 8px;
+	background-color: #0e0e0e;
+  border-radius: 16px;
+}
+
+#workspaces button.active{
+	font-family: 'Bodoni* 24 Medium';
+	font-size: 24px;
+	color: #ffffff;
+}
+
+#clock{
+	font-size: 12px;
+	margin: 15px;
+	color: #ffffff;
+	padding: 15px 10px;
+	margin: 0px;
+	background: rgba(0,0,0,0);
+}
+
+#workspaces {
+	padding: 15px 10px;
+	margin: 0px;
+	border-radius: 2px;
+	background-color: rgba(0,0,0, 0);
+}
+
+#pulseaudio,
+#custom-wifi,
+#bluetooth,
+#battery {
+	padding: 10px 10px;
+	color: #ffffff;
+	background-color: rgba(0,0,0, 0);
+}

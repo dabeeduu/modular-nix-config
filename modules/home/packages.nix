@@ -1,0 +1,37 @@
+{ pkgs, ... }: {
+  home.packages = with pkgs; [
+    alacritty
+    wl-clipboard
+    adwaita-icon-theme
+    dunst
+    libnotify
+    tree
+    kubectl
+    dbeaver-bin
+    postman
+    awscli
+    doublecmd
+    go
+    swaylock
+    nautilus
+    imagemagick
+    zsh-z
+    lazygit
+    gcc
+    pkg-config
+    rdkafka
+    kubeseal
+    bluetui
+    lsof
+    spotify
+    ripgrep
+    scrcpy
+    gh
+    wlsunset
+    fastfetch
+    obs-studio
+    slack
+    playerctl
+    openssl
+  ];
+}
