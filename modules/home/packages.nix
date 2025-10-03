@@ -33,5 +33,6 @@
     slack
     playerctl
     openssl
+    spotify-player
   ];
 }
